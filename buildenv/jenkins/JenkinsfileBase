@@ -807,7 +807,7 @@ def runTest( ) {
 				if ( sh(script:"which Xvfb 2>&1", returnStatus:true) != 0 ) {
 					sh "mkdir -p -m 1777 /tmp/.X11-unix"
 					sh "weston --no-config --socket=wayland-vfb --backend=headless-backend.so --xwayland &"
-					env.DISPLAY = ":0"
+					env.DISPLAY = "rtsvc-ubu22x86-hur-1.hursley.ibm.com:1"
 
 					echo "env.DISPLAY is ${env.DISPLAY}"
 					sshagent (credentials: ["$params.SSH_AGENT_CREDENTIAL"], ignoreMissing: true) {
