@@ -796,7 +796,7 @@ def runTest( ) {
 
 			} else if (env.SPEC.startsWith('sunos')) {
 				sh "/usr/X11/bin/Xvfb :2 -screen 0 1024x768x24 &"
-				env.DISPLAY = ":2"
+				env.DISPLAY = "rtsvc-ubu22x86-hur-1.hursley.ibm.com:1"
 				echo "env.DISPLAY is ${env.DISPLAY}"
 			}
 		}
